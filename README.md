@@ -94,3 +94,6 @@
 	começando de 1 até N. Para cada linha, mostrar o número da linha, depois o quadrado e o cubo do valor, conforme 
 	exemplo. </li>
 </ol>
+
+### Classes, Atributos, Métodos, Membros Estáticos
+01) Resolvendo um problema sem orientação a objetos
