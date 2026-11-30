@@ -97,3 +97,4 @@
 
 ### Classes, Atributos, Métodos, Membros Estáticos
 01) Resolvendo um problema sem orientação a objetos
+02) Criando uma classe com três atributos para representar melhor um Triângulo
