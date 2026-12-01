@@ -102,4 +102,6 @@
 <ol>
 	<li>Fazer um programa para ler os dados de duas pessoas, depois mostrar o nome da pessoa mais 
 	velha. </li>
+	<li>Fazer um programa para ler nome e salário de dois funcionários. Depois, mostrar o salário 
+	médio dos funcionários.</li>
 </ol>
