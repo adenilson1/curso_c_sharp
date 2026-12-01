@@ -98,3 +98,8 @@
 ### Classes, Atributos, Métodos, Membros Estáticos
 01) Resolvendo um problema sem orientação a objetos
 02) Criando uma classe com três atributos para representar melhor um Triângulo
+03) Lista de exercícios 1:
+<ol>
+	<li>Fazer um programa para ler os dados de duas pessoas, depois mostrar o nome da pessoa mais 
+	velha. </li>
+</ol>
