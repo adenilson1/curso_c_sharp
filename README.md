@@ -107,3 +107,4 @@
 </ol>
 04) Criando um método para obtermos os benefícios de reaproveitamento e delegação.
 05) Começando a resolver um segundo problema exemplo.
+06) Object e ToString
