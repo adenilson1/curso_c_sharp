@@ -105,3 +105,4 @@
 	<li>Fazer um programa para ler nome e salário de dois funcionários. Depois, mostrar o salário 
 	médio dos funcionários.</li>
 </ol>
+04) Criando um método para obtermos os benefícios de reaproveitamento e delegação.
