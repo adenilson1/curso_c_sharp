@@ -18,7 +18,8 @@ namespace Exercise27 {
                 return "APROVADO";
             }
             else {
-                return "REPROVADO";
+                return "REPROVADO" 
+                     + "\nFALTAM = " + (60.00 - NotaFinal()).ToString("F2", CultureInfo.InvariantCulture); 
               }
         }
 
@@ -26,19 +27,10 @@ namespace Exercise27 {
 
         public override string ToString() {
 
-            if (AprovadoReprovado() == "APROVADO") {
-                return 
-                      "\nNOTA FINAL = " + NotaFinal().ToString("F2", CultureInfo.InvariantCulture)
-                    + "\n" + AprovadoReprovado();
-            }
-            else {
-                return
-                      "\nNOTA FINAL = " + NotaFinal().ToString("F2", CultureInfo.InvariantCulture)
-                    + "\n" + AprovadoReprovado() 
-                    + "\nFALTAM = " + (60.00 - NotaFinal()).ToString("F2", CultureInfo.InvariantCulture);
-            }
-            
+            return "\nNOTA FINAL = " + NotaFinal().ToString("F2", CultureInfo.InvariantCulture)
+                + "\n" + AprovadoReprovado();            
         }
 
     }
+
 }
