@@ -127,3 +127,5 @@
 	para o aluno obter o mínimo para ser aprovado (que é 60 pontos). Você deve criar uma classe Aluno para resolver 
 	este problema. </li>
 </ol>
+
+09) Membros Estáticos -PARTE 1
