@@ -129,3 +129,4 @@
 </ol>
 
 09) Membros Estáticos -PARTE 1
+10) Membros Estáticos -PARTE 2
