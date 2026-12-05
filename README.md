@@ -130,3 +130,10 @@
 
 09) Membros Estáticos -PARTE 1
 10) Membros Estáticos -PARTE 2
+11) Exercício:
+<ol>
+	<li>Façaumprogramaparaleracotaçãododólar,edepoisumvaloremdólaresasercompradopor
+	umapessoaemreais. Informarquantosreaisapessoavaipagarpelosdólares,considerandoainda
+	queapessoateráquepagar6%deIOFsobreovaloremdólar.CriarumaclasseConversorDeMoeda
+	paraserresponsávelpeloscálculos</li>
+</ol>
