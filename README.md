@@ -137,3 +137,5 @@
 	queapessoateráquepagar6%deIOFsobreovaloremdólar.CriarumaclasseConversorDeMoeda
 	paraserresponsávelpeloscálculos</li>
 </ol>
+
+### Construtores, palavra this, sobrecarga, encapsulamento.
