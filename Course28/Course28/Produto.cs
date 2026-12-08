@@ -5,24 +5,14 @@ namespace Course28 {
         public double Preco;
         public int Quantidade;
 
-        // construtor
 
-        public Produto() { 
-            // vazio
-        }
 
-        public Produto(string nome, double preco, int quantidade) {
-
-            Nome = nome;
-            Preco = preco;
-            Quantidade = quantidade;
+        public Produto() {
         }
 
         public Produto(string nome, double preco) {
             Nome = nome;
             Preco = preco;
-            Quantidade = 0; // nao precisava ser declarado, porque por padrao uma variavel nao declarada 
-                            // pode ser iniciada como null ou zero
         }
 
 
