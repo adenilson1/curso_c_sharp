@@ -144,3 +144,4 @@
 03) Sintaxe alternativa para inicialização de valores
 04) Palavra this
 05) Encapsulamento
+06) Properties
