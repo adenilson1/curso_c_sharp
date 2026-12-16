@@ -145,3 +145,4 @@
 04) Palavra this
 05) Encapsulamento
 06) Properties
+07) Auto Properties
