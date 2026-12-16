@@ -3,7 +3,7 @@ namespace Course31 {
 
     class Produto {
         private string _nome;
-        public double Preco { get; private set; }
+        public double Preco { get; private set; } // propriedades autoimplementadas
         public int Quantidade { get; private set; }
 
 
