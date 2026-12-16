@@ -2,11 +2,15 @@
 namespace Course31 {
 
     class Produto {
+        //Atributos privados
         private string _nome;
-        public double Preco { get; private set; } // propriedades autoimplementadas
+
+        // propriedades autoimplementadas
+        public double Preco { get; private set; } 
         public int Quantidade { get; private set; }
 
 
+        //Construtores
         public Produto() {
 
         }
@@ -17,6 +21,7 @@ namespace Course31 {
             Quantidade = quantidade;
         }
 
+        // Propriedades customizadas
         public string Nome {
 
             get { return _nome; }
@@ -27,8 +32,9 @@ namespace Course31 {
             }
         }
 
+        // Métodos de classe
 
-        //Calculo do valor total do estoque
+        //Método de Calculo do valor total do estoque
         public double ValorTotalEmEstoque() {
             return Preco * Quantidade;
         }
