@@ -165,3 +165,4 @@
 </ol>
 
 ### Componentes de memória, arrays e listas.
+01) Tipos referências e tipos valor
