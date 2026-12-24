@@ -168,3 +168,4 @@
 01) Tipos referências e tipos valor - teoria
 02) Desalocação de memória - garbage collector e escopo local - teoria
 03) Nullable
+04) Vetores - Parte 01
