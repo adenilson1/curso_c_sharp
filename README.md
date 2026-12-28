@@ -170,3 +170,13 @@
 03) Nullable
 04) Vetores - Parte 01
 05) Vetores - Parte 02
+06) Exercício
+<ol>
+	<li>A dona de pensionato possui dez quartos para alugar para estudantes, sendo esses quanrtos
+	identificados pelos números de 0 a 9.
+	Fazer um programa que inice com todos os dez quartos vazios, e depois leia uma quantidade N
+	representado o número de estudantes que vão alugar quartos (N pode ser de 1 a 10). Em 
+	seguida, registre o aluguel dos estudante, bem como qual dos quartos ele escolheu (de 0 a 9).
+	Suponha que seja, escolhido um quarto vago. Ao final, seu programa deve imprimir um relatório
+	de todas as ocupações do pensionato, por ordem de quarto.</li>
+</ol>
