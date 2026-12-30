@@ -180,3 +180,5 @@
 	Suponha que seja, escolhido um quarto vago. Ao final, seu programa deve imprimir um relatório
 	de todas as ocupações do pensionato, por ordem de quarto.</li>
 </ol>
+
+07) Modificador de parametros
